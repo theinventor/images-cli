@@ -1,0 +1,45 @@
+{
+  "name": "images-cli",
+  "version": "0.1.0",
+  "description": "Open-source CLI for image generation and editing using OpenAI gpt-image-2",
+  "type": "module",
+  "bin": {
+    "images": "./dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "tsx src/index.ts",
+    "prepare": "npm run build",
+    "prepublishOnly": "npm run build"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/theinventor/images-cli.git"
+  },
+  "homepage": "https://github.com/theinventor/images-cli",
+  "bugs": "https://github.com/theinventor/images-cli/issues",
+  "keywords": [
+    "openai",
+    "gpt-image-2",
+    "image-generation",
+    "image-editing",
+    "cli",
+    "ai"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "openai": "^4.80.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
