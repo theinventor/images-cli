@@ -16,6 +16,7 @@ export function registerInfo(program: Command) {
   program
     .command('info')
     .description('Print model capabilities and valid option values as JSON')
+    .option('--json', 'Emit machine-readable JSON on stdout', false)
     .action(() => {
       const payload = {
         model: MODEL,
